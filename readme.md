@@ -10,10 +10,10 @@ Users can create, edit, view, and delete journal entries stored locally on devic
 <img src="Rejinote/Screenshots/img1.png" width="150">
 
 ### Add / Edit Entry Sheet
-<img src="Rejinote/Screenshots/img1.png" width="150">
+<img src="Rejinote/Screenshots/img2.png" width="150">
 
 ### Journal Entries
-<img src="Rejinote/Screenshots/img1.png" width="150">
+<img src="Rejinote/Screenshots/img3.png" width="150">
 
 ---
 
